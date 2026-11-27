@@ -40,14 +40,17 @@ const materials = {
       <p>Lingkungan hidup adalah segala sesuatu yang berada di sekitar manusia dan makhluk hidup, meliputi benda hidup maupun benda tidak hidup yang saling memengaruhi.</p>
 
       <h3>Penerapan dalam Kehidupan Sehari-hari</h3>
-      <p>1. Membuang sampah pada tempatnya.</p>
-      <p>2. Menanam dan merawat pohon.</p>
-      <p>3. Menghemat penggunaan air.</p>
-      <p>4. Menjaga kebersihan lingkungan.</p>
-      <p>5. Tidak merusak alam dan habitat hewan.</p>
+      <p>1. Menghilangkan Gengsi Selama Pekerjaan Itu HalalBanyak orang kerap merasa malu atau gengsi melakoni pekerjaan tertentu karena takut dipandang sebelah mata oleh orang lain. Serma Priyo membuktikan bahwa sebagai seorang abdi negara, ia tidak malu mencari tambahan rezeki dengan cara memulung asalkan halal. Ini mengajarkan kita untuk tidak memilih-milih pekerjaan yang jujur.   .</p>
+      
+      <p>2. Etos Kerja dan Tanggung Jawab yang Tinggi
+Sepulang dari tugas kedinasan resminya, beliau tidak lantas menghabiskan waktu untuk bermalas-malasan, melainkan tetap produktif mencari nafkah tambahan. Sikap ini menunjukkan bentuk tanggung jawab yang besar sebagai kepala keluarga untuk memastikan kebutuhan keluarganya tercukupi dengan baik..</p>
+      <p>3. Kejujuran dan Integritas
+Prinsip utama yang dipegang beliau adalah kehati-hatian dalam menjaga rezeki tetap bersih dan jauh dari hal-hal yang tidak baik. Nilai ini mengingatkan kita untuk selalu mengutamakan kejujuran dan integritas dalam setiap aspek kehidupan, sekecil apapun bentuk usahanya..</p>
+      <p>4.Sederhana dan Rendah Hati
+Jabatan atau status sosial yang dimiliki seseorang tidak lantas membuatnya tinggi hati. Kesediaan beliau untuk melakoni pekerjaan di sektor informal menunjukkan kerendahan hati yang patut diacungi jempol dan ditiru dalam berinteraksi sosial sehari-hari..</p>
 
       <h3>Kesimpulan</h3>
-      <p>Menjaga lingkungan merupakan tanggung jawab bersama agar alam tetap bersih, sehat, dan lestari.</p>
+      <p>Kisah Serma Priyo Widodo mengajarkan kita bahwa **kerja keras, kejujuran, dan kerendahan hati** jauh lebih berharga daripada sekadar gengsi atau status sosial. Selama pekerjaan itu halal dan baik, kita harus menjalaninya dengan penuh tanggung jawab dan rasa syukur demi keluarga maupun masa depan..</p>
     </div>
   `,
 
