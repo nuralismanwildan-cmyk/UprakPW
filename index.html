@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RuangBelajar - Platform Edukasi</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">Kelompok<span>4.</span></a>
+  <nav>
+    <a href="#home">Beranda</a>
+    <a href="#about">Tentang</a>
+    <a href="#subjects">Pelajaran</a>
+    <a href="#articles">Artikel</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="tag">✦ PLATFORM EDUKASI DIGITAL</span>
+    <h1>Belajar Lebih Mudah,<br><span>Raih Masa Depan.</span></h1>
+    <p>Temukan berbagai materi pembelajaran sekolah dalam satu platform. Belajar kapan saja dan di mana saja.</p>
+    <a href="#subjects" class="primary-btn">Mulai Belajar →</a>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="book-icon">📚</div>
+      <h3>Knowledge is Power</h3>
+      <p>Terus belajar, terus berkembang.</p>
+      <div class="progress"><span></span></div>
+      <small>Semangat belajarmu dimulai di sini!</small>
+    </div>
+    <div class="floating-icon one">✏️</div>
+    <div class="floating-icon two">🎓</div>
+  </div>
+</section>
+
+<section class="stats">
+  <div><h2>03+</h2><p>Mata Pelajaran</p></div>
+  <div><h2>10+</h2><p>Materi Pembelajaran</p></div>
+  <div><h2>100%</h2><p>Semangat Belajar</p></div>
+</section>
+
+<section class="about section" id="about">
+  <div class="section-heading">
+    <span class="tag">TENTANG KAMI</span>
+    <h2>Belajar Jadi Lebih <span>Menyenangkan</span></h2>
+    <p>RuangBelajar adalah platform edukasi yang menyediakan materi pembelajaran sekolah dengan tampilan sederhana dan mudah dipahami.</p>
+  </div>
+</section>
+
+<section class="subjects section" id="subjects">
+  <div class="section-heading">
+    <span class="tag">MATERI PEMBELAJARAN</span>
+    <h2>Pilih Mata <span>Pelajaran</span></h2>
+    <p>Temukan materi yang ingin kamu pelajari.</p>
+  </div>
+
+  <div class="search-box">
+    <span>🔍</span>
+    <input type="text" id="searchInput" placeholder="Cari mata pelajaran atau materi...">
+  </div>
+
+  <div class="subject-grid" id="subjectGrid">
+
+    <article class="subject-card" data-search="plh lingkungan hidup alam hadits al quran">
+      <div class="subject-icon green">🌱</div>
+      <span class="subject-label">LINGKUNGAN</span>
+      <h3>Pengantar Lingkungan Hidup</h3>
+      <p>Mengenal lingkungan hidup dan penerapan Al-Qur'an serta hadis dalam kehidupan sehari-hari.</p>
+      <button onclick="openMaterial('plh')">Pelajari Materi →</button>
+    </article>
+
+    <article class="subject-card" data-search="bahasa indonesia perjuangan hidup serma priyo widodo">
+      <div class="subject-icon orange">📖</div>
+      <span class="subject-label">BAHASA</span>
+      <h3>Bahasa Indonesia</h3>
+      <p>Mempelajari kisah inspiratif perjuangan hidup Serma Priyo Widodo.</p>
+      <button onclick="openMaterial('indonesia')">Pelajari Materi →</button>
+    </article>
+
+    <article class="subject-card" data-search="pai agama islam al quran hadis lingkungan">
+      <div class="subject-icon purple">🕌</div>
+      <span class="subject-label">KEAGAMAAN</span>
+      <h3>PAIBP</h3>
+      <p>Memahami dalil Al-Qur'an dan hadis tentang menjaga kelestarian lingkungan.</p>
+      <button onclick="openMaterial('pai')">Pelajari Materi →</button>
+    </article>
+
+  </div>
+  <p id="emptyMessage" hidden>Materi tidak ditemukan.</p>
+</section>
+
+<section class="material-section" id="materialSection" hidden>
+  <div class="material-container">
+    <button class="back-btn" onclick="closeMaterial()">← Kembali ke pelajaran</button>
+    <div id="materialContent"></div>
+  </div>
+</section>
+
+<section class="articles section" id="articles">
+  <div class="section-heading">
+    <span class="tag">INFORMASI</span>
+    <h2>Belajar dan <span>Menginspirasi</span></h2>
+    <p>Pengetahuan kecil hari ini dapat menjadi perubahan besar esok hari.</p>
+  </div>
+  <div class="article-card">
+    <div class="article-image">🌍</div>
+    <div>
+      <span class="subject-label">LINGKUNGAN HIDUP</span>
+      <h3>Menjaga Lingkungan Merupakan Tanggung Jawab Bersama</h3>
+      <p>Mulai dari hal sederhana seperti membuang sampah pada tempatnya, menghemat air, dan menanam pohon.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <a href="#" class="logo">Ruang<span>Belajar.</span></a>
+  <p>Platform edukasi untuk generasi masa depan.</p>
+  <small>© 2026 RuangBelajar. Dibuat untuk pembelajaran.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
